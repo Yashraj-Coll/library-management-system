@@ -1,0 +1,30 @@
+# Visual Studio
+*.suo
+*.user
+.vs/
+bin/
+obj/
+
+# Database logs
+*.ldf
+
+# Build files
+*.dll
+*.exe
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Web info
+vwd.webinfo
+
+# Database files
+*.mdf
+*.ldf
+App_Data/*.mdf
+App_Data/*.ldf
